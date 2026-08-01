@@ -1,42 +1,34 @@
 import type { Metadata } from "next";
-import { EcommerceMetrics } from "@/components/ecommerce/EcommerceMetrics";
+import MetricCards from "@/components/delivery/MetricCard";
 import React from "react";
-import MonthlyTarget from "@/components/ecommerce/MonthlyTarget";
-import MonthlySalesChart from "@/components/ecommerce/MonthlySalesChart";
-import StatisticsChart from "@/components/ecommerce/StatisticsChart";
-import RecentOrders from "@/components/ecommerce/RecentOrders";
-import DemographicCard from "@/components/ecommerce/DemographicCard";
+import PageHeader from "@/components/delivery/PageHeader";
+import DailyTarget from "@/components/delivery/DailyTarget";
+import OrdersByHourChart from "@/components/delivery/OrdersByHourChart";
+import RevenueOrdersChart from "@/components/delivery/RevenueOrdersChart";
+import TopZonesCard from "@/components/delivery/TopZonesCard";
+import LiveOrders from "@/components/delivery/LiveOrders";
+import AlertCard from "@/components/live/AlertCard";
+import OrderFunnel from "@/components/live/OrderFunnel";
+import ActivityFeed from "@/components/live/ActivityFeed";
+import Leaderboard from "@/components/live/Leaderboard";
+import LiveMapCard from "@/components/live/LiveMapCard";
+import DashboardClient from "./DashboardClient";
+import {
+  BoxIconLine,
+  GroupIcon,
+  DollarLineIcon,
+  PaperPlaneIcon,
+  TimeIcon,
+  CheckCircleIcon,
+  AlertIcon,
+  ShootingStarIcon,
+} from "@/icons";
 
 export const metadata: Metadata = {
-  title:
-    "Next.js E-commerce Dashboard | TailAdmin - Next.js Dashboard Template",
-  description: "This is Next.js Home for TailAdmin Dashboard Template",
+  title: "UberEats Super Admin Dashboard",
+  description: "UberEats-style super admin dashboard with RBAC - Command Center",
 };
 
-export default function Ecommerce() {
-  return (
-    <div className="grid grid-cols-12 gap-4 md:gap-6">
-      <div className="col-span-12 space-y-6 xl:col-span-7">
-        <EcommerceMetrics />
-
-        <MonthlySalesChart />
-      </div>
-
-      <div className="col-span-12 xl:col-span-5">
-        <MonthlyTarget />
-      </div>
-
-      <div className="col-span-12">
-        <StatisticsChart />
-      </div>
-
-      <div className="col-span-12 xl:col-span-5">
-        <DemographicCard />
-      </div>
-
-      <div className="col-span-12 xl:col-span-7">
-        <RecentOrders />
-      </div>
-    </div>
-  );
+export default function Dashboard() {
+  return <DashboardClient />;
 }

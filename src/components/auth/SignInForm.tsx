@@ -24,11 +24,18 @@ export default function SignInForm() {
       <div className="flex flex-col justify-center flex-1 w-full max-w-md mx-auto">
         <div>
           <div className="mb-5 sm:mb-8">
+            <div className="flex items-center gap-2 mb-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-brand-500 text-white font-bold">U</div>
+              <div>
+                <p className="text-base font-bold text-gray-800 dark:text-white/90 leading-tight">UberEats</p>
+                <p className="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400 leading-tight">Super Admin</p>
+              </div>
+            </div>
             <h1 className="mb-2 font-semibold text-gray-800 text-title-sm dark:text-white/90 sm:text-title-md">
               Sign In
             </h1>
             <p className="text-sm text-gray-500 dark:text-gray-400">
-              Enter your email and password to sign in!
+              Enter your admin credentials to access the UberEats control center!
             </p>
           </div>
           <div>
